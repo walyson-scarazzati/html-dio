@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,20 +9,15 @@
     <script src="src/Componentes/CardNews.js" defer></script>
     <script src="src/Componentes/TituloDinamico.js" defer></script>
 </head>
+
 <body>
     <div class="container">
-        <div class="card">
-            <div class="card_left">
-                <span>Felipe Aguiar</span>
-                <h1>Darth Vader Contrata Devs</h1>
-                <p>Darth Vader está em busca de desenvolvedores talentosos para sua equipe.</p>
-            </div>
-            <div class="card_right">
-                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" width="300" height="300" alt="Darth Vader">
-            </div>
-        </div>
+        <card-news autor="Felipe Aguiar" title="Darth Vader Contrata Devs"
+            content="Darth Vader está em busca de desenvolvedores talentosos para sua equipe."
+            imagem="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" link-url="https://www.google.com">
+        </card-news>
     </div>
-    <card-news></card-news>
-    <titulo-dinamico titulo="noticia urgente"></titulo-dinamico>
+
 </body>
+
 </html>
